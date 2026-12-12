@@ -1,0 +1,4 @@
+v3.9.74 / vc143
+apk: alam-al-horouf-3.9.74-vc143.apk
+sha256: ea35398dbe50232c6201c2b7ce495cffe55530ba6f3e7f766c217373fddaa381
+published: 2026-12-12
